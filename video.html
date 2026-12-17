@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Видео - Mon Etoile Show Ballet: все 42 ролика</title>
+  <meta name="description" content="Все видео Mon Etoile Show Ballet: карнавал Бразилии, народные танцы, кабаре и шоу-гёрлз, белые лебеди, Новый год, LED-шоу, этно и спецномера. 42 ролика с выступлений и репетиций.">
+  <meta name="theme-color" content="#0a0610">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Mon Etoile Show Ballet">
+  <meta property="og:title" content="Видео - Mon Etoile Show Ballet">
+  <meta property="og:description" content="42 ролика из репертуара и с выступлений: выберите направление и смотрите.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/oranienbaum-400-normal-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header site-header--compact is-solid" id="site-header">
+    <div class="container site-header__in">
+      <a class="brand" href="index.html" aria-label="Mon Etoile Show Ballet - на главную">
+        <img src="assets/img/brand/logo-ivory.png" alt="Mon Etoile Show Ballet" width="655" height="666">
+        <span class="brand__tag">Шоу-балет<br>Ставрополь</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="programs.html">Направления</a>
+        <a href="video.html" class="is-active" aria-current="page">Видео</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="about.html">О шоу-балете</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <a class="btn btn--sm header__cta" href="contacts.html">Забронировать</a>
+      <button class="burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" data-drawer aria-hidden="true">
+    <nav class="drawer__nav" aria-label="Мобильная навигация">
+      <a href="index.html" style="--i:0"><small>01</small>Главная</a>
+      <a href="programs.html" style="--i:1"><small>02</small>Направления</a>
+      <a href="video.html" style="--i:2" class="is-active"><small>03</small>Видео</a>
+      <a href="gallery.html" style="--i:3"><small>04</small>Галерея</a>
+      <a href="about.html" style="--i:4"><small>05</small>О шоу-балете</a>
+      <a href="contacts.html" style="--i:5"><small>06</small>Контакты</a>
+    </nav>
+    <div class="drawer__foot">
+      <a class="btn btn--block" href="contacts.html">Забронировать выступление</a>
+      <p class="drawer__note">Ставрополь · гастроли по России и за рубежом</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <img class="page-hero__mark" src="assets/img/brand/logo-ivory.png" alt="" aria-hidden="true">
+      <div class="container">
+        <ol class="page-hero__crumbs">
+          <li><a href="index.html">Главная</a></li>
+          <li>Видео</li>
+        </ol>
+        <p class="eyebrow">Видеогалерея</p>
+        <h1 class="page-hero__title">Все видео <em>Mon Etoile</em></h1>
+        <p class="page-hero__lead">42 ролика: карнавал Бразилии, народные танцы, кабаре, белые лебеди, Новый год, LED-шоу, этно и спецномера. Выберите направление - и нажмите на кадр, чтобы посмотреть номер.</p>
+        <ul class="page-hero__meta">
+          <li>42 видео</li>
+          <li>7 направлений</li>
+          <li>Горизонтальные и вертикальные</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="filters-wrap">
+      <div class="container">
+        <div class="filters" id="video-filters" role="group" aria-label="Фильтр видео по направлению">
+          <!-- Кнопки-фильтры собираются из assets/js/video-data.js -->
+        </div>
+      </div>
+    </div>
+
+    <section class="section section--plum video-page" aria-label="Список видео">
+      <div class="container">
+        <p class="gallery-count" id="video-count" role="status" aria-live="polite">Загрузка видео...</p>
+        <div class="vgrid vgrid--3" id="video-grid">
+          <!-- Карточки видео собираются из assets/js/video-data.js -->
+        </div>
+        <noscript>
+          <p class="gallery-empty">Для просмотра видео включите, пожалуйста, JavaScript в браузере.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="cta-band" id="priglasit">
+      <img class="cta-band__mark" src="assets/img/brand/logo-ivory.png" alt="" aria-hidden="true" loading="lazy" width="655" height="666">
+      <div class="container">
+        <div class="cta-band__inner reveal">
+          <p class="eyebrow">Бронирование</p>
+          <h2 class="cta-band__title">Понравился номер? <em>Пригласите на праздник</em></h2>
+          <p class="cta-band__lead">Расскажите о событии: дата, город, повод и площадка. Подберём номера из репертуара и согласуем программу. Цены - по запросу.</p>
+          <div class="cta-band__actions">
+            <a class="btn btn--ivory btn--lg" href="contacts.html">Оставить заявку
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost-light btn--lg" href="gallery.html">Смотреть фото</a>
+          </div>
+          <p class="cta-band__note">Ставрополь · гастроли по России и за рубежом</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/img/brand/logo-ivory.png" alt="Mon Etoile Show Ballet" width="655" height="666" loading="lazy">
+          <p class="footer__about">Шоу-балет из Ставрополя: карнавал Бразилии, народные танцы, кабаре, белые лебеди и новогодние программы. Гастроли по России и за рубежом.</p>
+          <a class="link-arrow" href="contacts.html">Пригласить на праздник
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div>
+          <p class="footer__title">Разделы</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="programs.html">Направления</a></li>
+            <li><a href="video.html">Видео</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="about.html">О шоу-балете</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Направления</p>
+          <ul class="footer__list">
+            <li><a href="programs.html#carnival">Карнавал Бразилии</a></li>
+            <li><a href="programs.html#folk">Народные танцы</a></li>
+            <li><a href="programs.html#cabaret">Кабаре и шоу-гёрлз</a></li>
+            <li><a href="programs.html#swans">Белые лебеди</a></li>
+            <li><a href="programs.html#newyear">Новый год</a></li>
+            <li><a href="programs.html#led">LED-шоу</a></li>
+            <li><a href="programs.html#special">Этно и спецномера</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__title">Контакты</p>
+          <div class="footer__contact">
+            <p>Ставрополь<br>гастроли по России и за рубежом</p>
+            <p><small>Телефон</small><span class="ph">+7 (___) ___-__-__</span></p>
+            <p><small>E-mail</small><span class="ph">__@__.__</span></p>
+            <p><small>Telegram</small><span class="ph">@___</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Mon Etoile Show Ballet. Все права защищены.</p>
+        <p><a href="privacy.html">Политика конфиденциальности</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно видео -->
+  <div class="modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-close aria-label="Закрыть видео">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal__player">
+        <video id="modal-video" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="modal__bar">
+        <div>
+          <p class="modal__cat" id="modal-cat"></p>
+          <h3 class="modal__title" id="video-modal-title"></h3>
+        </div>
+        <p class="modal__dur" id="modal-dur"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/video-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
