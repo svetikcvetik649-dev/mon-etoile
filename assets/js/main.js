@@ -82,18 +82,7 @@
   /* ---------- Год в подвале ---------- */
   qsa('[data-year]').forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
 
-  /* ---------- Фоновое видео на первом экране ----------
-     На телефонах и при отключённой анимации остаётся постер, видео не скачивается. */
-  var heroVideo = qs('#hero-video');
-  if (heroVideo) {
-    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!reduceMotion && window.innerWidth > 760) {
-      heroVideo.preload = 'auto';
-      try { heroVideo.load(); } catch (err) {}
-      var heroPlay = heroVideo.play();
-      if (heroPlay && typeof heroPlay.catch === 'function') heroPlay.catch(function () { /* останется постер */ });
-    }
-  }
+  /* Первый экран главной - статичный кадр (см. index.html), видео там не загружается. */
 
   /* ---------- Лента фото на главной: стрелки ---------- */
   var strip = qs('#home-strip');
@@ -218,6 +207,12 @@
     if (p && typeof p.catch === 'function') p.catch(function () { /* пользователь сам нажмёт Play */ });
     window.setTimeout(function () { if (mClose) mClose.focus(); }, 60);
   }
+  function getFocusable(container) {
+    var sel = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), video[controls], [tabindex]:not([tabindex="-1"])';
+    return qsa(sel, container).filter(function (el) {
+      return el.getClientRects().length > 0 && getComputedStyle(el).visibility !== 'hidden';
+    });
+  }
   function closeVideo() {
     if (!modal.classList.contains('is-open')) return;
     modal.classList.remove('is-open');
@@ -243,9 +238,16 @@
     if (!modal.classList.contains('is-open')) return;
     if (e.key === 'Escape') { closeVideo(); return; }
     if (e.key === 'Tab') {
-      // В окне один основной элемент управления - кнопка закрытия; не выпускаем фокус наружу
-      e.preventDefault();
-      if (mClose) mClose.focus();
+      // Фокус ходит по всем доступным элементам окна: кнопка закрытия и плеер
+      var items = getFocusable(modal);
+      if (!items.length) { e.preventDefault(); return; }
+      var first = items[0], last = items[items.length - 1];
+      var active = doc.activeElement;
+      if (e.shiftKey) {
+        if (active === first || !modal.contains(active)) { e.preventDefault(); last.focus(); }
+      } else if (active === last || !modal.contains(active)) {
+        e.preventDefault(); first.focus();
+      }
     }
   });
 })();

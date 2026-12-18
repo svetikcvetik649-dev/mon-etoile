@@ -476,15 +476,14 @@ button { font: inherit; color: inherit; }
   isolation: isolate;
 }
 .hero__media { position: absolute; inset: 0; z-index: -2; }
-.hero__media video,
 .hero__media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+  object-position: 64% 36%;
+  filter: brightness(0.86) saturate(1.08) contrast(1.04);
 }
-.hero__media video { object-position: 64% 36%; filter: brightness(0.8) saturate(1.14) contrast(1.06); }
-.hero__bg-mobile { display: none; }
 .hero__scrim {
   position: absolute;
   inset: 0;
@@ -876,10 +875,9 @@ button { font: inherit; color: inherit; }
   .brand__tag { display: none; }
 
   .hero { align-items: flex-end; min-height: 100svh; }
-  .hero__media video { display: none; }
-  .hero__bg-mobile {
-    display: block;
-    object-position: 50% 22%;
+  .hero__media img {
+    object-position: 50% 24%;
+    filter: brightness(0.9) saturate(1.06) contrast(1.03);
   }
   .hero__scrim {
     background:

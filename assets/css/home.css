@@ -54,6 +54,8 @@
 .tile--newyear { grid-column: span 4; grid-row: span 2; }
 .tile--led { grid-column: span 4; }
 .tile--special { grid-column: span 4; }
+.tile--sinatra { grid-column: span 12; grid-row: span 2; }
+.tile--sinatra img { object-position: 50% 20%; }
 
 .tile__num {
   position: absolute;
@@ -551,6 +553,7 @@
   .tile--folk, .tile--cabaret { grid-column: span 3; }
   .tile--swans, .tile--newyear { grid-column: span 3; grid-row: span 2; }
   .tile--led, .tile--special { grid-column: span 3; }
+  .tile--sinatra { grid-column: span 6; grid-row: span 1; }
   .tile__desc { display: none; }
   .mosaic { grid-auto-rows: clamp(170px, 26vw, 240px); }
 
@@ -574,6 +577,7 @@
   .mosaic { grid-template-columns: 1fr; grid-auto-rows: auto; gap: 14px; }
   .tile { grid-column: 1 / -1 !important; grid-row: auto !important; aspect-ratio: 16 / 11; }
   .tile--carnival { aspect-ratio: 4 / 4.6; }
+  .tile--sinatra { aspect-ratio: 16 / 10; }
   .tile__num { font-size: 2.2rem; top: 14px; left: 16px; }
   .tile__body { padding: 18px 18px; }
   .tile__name, .tile--compact .tile__name { font-size: 1.75rem; }

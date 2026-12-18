@@ -18,7 +18,7 @@
 
   var filtersEl = qs('#gallery-filters');
   var countEl = qs('#gallery-count');
-  var CAT_ORDER = ['carnival', 'folk', 'cabaret', 'swans', 'newyear', 'ethno', 'show'];
+  var CAT_ORDER = ['carnival', 'folk', 'cabaret', 'swans', 'newyear', 'ethno', 'show', 'sinatra'];
   var CAT_NAMES = {
     carnival: 'Карнавал Бразилии',
     folk: 'Народные танцы',
@@ -26,7 +26,8 @@
     swans: 'Белые лебеди',
     newyear: 'Новый год',
     ethno: 'Этно',
-    show: 'Шоу'
+    show: 'Шоу',
+    sinatra: 'Синатра - 9 мая'
   };
   var CATS = CAT_ORDER.map(function (c) {
     return { id: c, name: CAT_NAMES[c], count: PHOTOS.filter(function (p) { return p.cat === c; }).length };
@@ -44,7 +45,7 @@
 
   function itemHTML(p, i) {
     return '<button type="button" class="pitem card-enter" style="--i:' + Math.min(i, 14) + '" data-idx="' + i + '" aria-label="Открыть фото: ' + esc(p.alt) + '">' +
-      '<img src="' + p.sm + '" alt="' + esc(p.alt) + '" loading="lazy" decoding="async" width="' + p.sw + '" height="' + p.sh + '">' +
+      '<img src="' + p.sm + '" srcset="' + p.sm + ' ' + p.sw + 'w, ' + p.lg + ' ' + p.w + 'w" sizes="(max-width: 760px) 48vw, (max-width: 1100px) 31vw, 23vw" alt="' + esc(p.alt) + '" loading="lazy" decoding="async" width="' + p.sw + '" height="' + p.sh + '">' +
       '<span class="pitem__zoom" aria-hidden="true">' + ICON_PLUS + '</span>' +
       '<span class="pitem__cap">' + esc(p.alt) + '</span>' +
     '</button>';
@@ -89,6 +90,13 @@
   var lastFocus = null;
   var touchX = null;
 
+  function getFocusable(container) {
+    var sel = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+    return qsa(sel, container).filter(function (el) {
+      return el.getClientRects().length > 0 && getComputedStyle(el).visibility !== 'hidden';
+    });
+  }
+
   function show(i) {
     if (!visible.length) return;
     idx = (i % visible.length + visible.length) % visible.length;
@@ -99,10 +107,11 @@
     lbImg.alt = p.alt;
     lbCap.textContent = p.alt;
     lbCount.textContent = (idx + 1) + ' / ' + visible.length + ' · ' + CAT_NAMES[p.cat];
-    // Предзагрузка соседних кадров
+    // Предзагрузка соседних кадров: на телефонах - облегчённые версии
+    var preloadFull = window.innerWidth > 760;
     [idx - 1, idx + 1].forEach(function (n) {
       var q = visible[(n + visible.length) % visible.length];
-      if (q) { var im = new Image(); im.src = q.lg; }
+      if (q) { var im = new Image(); im.src = preloadFull ? q.lg : q.sm; }
     });
   }
   function openLB(i) {
@@ -135,10 +144,20 @@
 
   doc.addEventListener('keydown', function (e) {
     if (!lb.classList.contains('is-open')) return;
-    if (e.key === 'Escape') closeLB();
-    else if (e.key === 'ArrowLeft') show(idx - 1);
-    else if (e.key === 'ArrowRight') show(idx + 1);
-    else if (e.key === 'Tab' && lbClose) { e.preventDefault(); lbClose.focus(); }
+    if (e.key === 'Escape') { closeLB(); return; }
+    if (e.key === 'ArrowLeft') { show(idx - 1); return; }
+    if (e.key === 'ArrowRight') { show(idx + 1); return; }
+    if (e.key === 'Tab') {
+      var items = getFocusable(lb);
+      if (!items.length) { e.preventDefault(); return; }
+      var first = items[0], last = items[items.length - 1];
+      var active = doc.activeElement;
+      if (e.shiftKey) {
+        if (active === first || !lb.contains(active)) { e.preventDefault(); last.focus(); }
+      } else if (active === last || !lb.contains(active)) {
+        e.preventDefault(); first.focus();
+      }
+    }
   });
 
   lb.addEventListener('touchstart', function (e) {

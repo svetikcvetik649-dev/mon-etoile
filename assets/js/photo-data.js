@@ -1,4 +1,4 @@
-/* Фотографии Mon Etoile: сгенерировано из папки «Галюсенька сайт» */
+/* Фотографии Mon Etoile: сгенерировано из папки «Галюсенька сайт»; 107 фото, 8 категорий */
 window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-01",
@@ -1325,5 +1325,70 @@ window.MONETOILE_PHOTOS = [
     "sh": 480,
     "lg": "assets/img/photos/show-03-lg.jpg",
     "sm": "assets/img/photos/show-03-sm.jpg"
+  },
+  {
+    "slug": "sinatra-01",
+    "cat": "sinatra",
+    "catName": "Синатра - 9 мая",
+    "alt": "Солистка в военной форме с кружевным платочком",
+    "idx": 201,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/sinatra-01-lg.jpg",
+    "sm": "assets/img/photos/sinatra-01-sm.jpg"
+  },
+  {
+    "slug": "sinatra-02",
+    "cat": "sinatra",
+    "catName": "Синатра - 9 мая",
+    "alt": "Солистка в гимнастёрке и пилотке в танце",
+    "idx": 202,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/sinatra-02-lg.jpg",
+    "sm": "assets/img/photos/sinatra-02-sm.jpg"
+  },
+  {
+    "slug": "sinatra-03",
+    "cat": "sinatra",
+    "catName": "Синатра - 9 мая",
+    "alt": "Три солистки в военной форме: чёрно-белый кадр",
+    "idx": 203,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/sinatra-03-lg.jpg",
+    "sm": "assets/img/photos/sinatra-03-sm.jpg"
+  },
+  {
+    "slug": "sinatra-04",
+    "cat": "sinatra",
+    "catName": "Синатра - 9 мая",
+    "alt": "Три солистки в военной форме у барабанной установки Sinatra",
+    "idx": 204,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/sinatra-04-lg.jpg",
+    "sm": "assets/img/photos/sinatra-04-sm.jpg"
+  },
+  {
+    "slug": "sinatra-05",
+    "cat": "sinatra",
+    "catName": "Синатра - 9 мая",
+    "alt": "Три солистки с кружевными платочками на сцене",
+    "idx": 205,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/sinatra-05-lg.jpg",
+    "sm": "assets/img/photos/sinatra-05-sm.jpg"
   }
 ];
