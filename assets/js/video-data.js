@@ -136,7 +136,7 @@ window.MONETOILE_VIDEOS = [
     "id": "11",
     "cat": "cabaret",
     "catName": "Кабаре и шоу-гёрлз",
-    "title": "Шоу-гёрлз: белые перья",
+    "title": "Шоу-гёрлз: чёрные перья",
     "dur": 18,
     "orient": "h",
     "poster": "assets/video/p11.jpg",
@@ -397,18 +397,6 @@ window.MONETOILE_VIDEOS = [
     "original": "VID_20250203_173745_688.mp4"
   },
   {
-    "id": "33",
-    "cat": "swans",
-    "catName": "Белые лебеди",
-    "title": "Белые лебеди на торжестве",
-    "dur": 26,
-    "orient": "v",
-    "poster": "assets/video/p33.jpg",
-    "src": "assets/video/v33.mp4",
-    "featured": false,
-    "original": "VID_20250605_142332_768.mp4.mov"
-  },
-  {
     "id": "34",
     "cat": "led",
     "catName": "LED-шоу",
@@ -479,18 +467,6 @@ window.MONETOILE_VIDEOS = [
     "src": "assets/video/v39.mp4",
     "featured": false,
     "original": "VID-20210223-WA0029.mp4"
-  },
-  {
-    "id": "40",
-    "cat": "cabaret",
-    "catName": "Кабаре и шоу-гёрлз",
-    "title": "Кан-кан на банкете",
-    "dur": 58,
-    "orient": "h",
-    "poster": "assets/video/p40.jpg",
-    "src": "assets/video/v40.mp4",
-    "featured": false,
-    "original": "VID-20210223-WA0030.mp4"
   },
   {
     "id": "41",
