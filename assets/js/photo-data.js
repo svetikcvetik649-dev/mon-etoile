@@ -3,7 +3,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-01",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Карнавальная группа на сцене в синих перьях",
     "idx": 4,
     "w": 1600,
@@ -16,7 +16,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-02",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Солистка в карнавальном костюме с оранжево-фиолетовыми перьями",
     "idx": 23,
     "w": 1600,
@@ -29,7 +29,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-03",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Солистка в сине-розовом карнавальном костюме",
     "idx": 24,
     "w": 1068,
@@ -42,7 +42,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-04",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Карнавальная группа на дворцовой лестнице",
     "idx": 27,
     "w": 1312,
@@ -55,7 +55,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-05",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Группа в синих и золотых костюмах на лестнице",
     "idx": 28,
     "w": 1600,
@@ -68,7 +68,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-06",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Три солистки в синих перьях",
     "idx": 29,
     "w": 1600,
@@ -81,7 +81,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-07",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Три солистки в синих перьях, крупный план",
     "idx": 30,
     "w": 1600,
@@ -94,7 +94,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-08",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Три солистки в сине-розовых перьях",
     "idx": 39,
     "w": 1280,
@@ -107,7 +107,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-09",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Карнавальная группа у цветочной стены",
     "idx": 43,
     "w": 1600,
@@ -120,7 +120,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-10",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Солистка в розово-синих перьях у цветов",
     "idx": 44,
     "w": 1600,
@@ -133,7 +133,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-11",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Три солистки в синих перьях у рояля",
     "idx": 45,
     "w": 1600,
@@ -146,7 +146,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-12",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Карнавальные солистки, крупный план",
     "idx": 46,
     "w": 1600,
@@ -159,7 +159,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-13",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Группа на лестнице в карнавальных костюмах",
     "idx": 47,
     "w": 1207,
@@ -172,7 +172,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-14",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Карнавальная группа на лестнице, вертикальный кадр",
     "idx": 48,
     "w": 1067,
@@ -185,7 +185,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-15",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Солистка в оранжевых перьях",
     "idx": 57,
     "w": 1066,
@@ -198,7 +198,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-16",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Портрет солистки в оранжевых перьях",
     "idx": 58,
     "w": 1066,
@@ -211,7 +211,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-17",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Три солистки в оранжевых перьях на улице",
     "idx": 59,
     "w": 1600,
@@ -224,7 +224,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-18",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Карнавальная солистка в оранжевых перьях",
     "idx": 61,
     "w": 960,
@@ -237,7 +237,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-19",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Солистка в синих перьях на тёмной сцене",
     "idx": 72,
     "w": 1067,
@@ -250,7 +250,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-20",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Солистка в синих перьях, поза на сцене",
     "idx": 73,
     "w": 1600,
@@ -263,7 +263,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-21",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Трио в синих и красных перьях",
     "idx": 74,
     "w": 1600,
@@ -276,7 +276,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-22",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Карнавальное трио в синих перьях",
     "idx": 75,
     "w": 1600,
@@ -289,7 +289,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-23",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Трио в синих перьях с распахнутыми руками",
     "idx": 76,
     "w": 1600,
@@ -302,7 +302,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-24",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Три солистки в красно-синих костюмах с перьями",
     "idx": 82,
     "w": 1600,
@@ -315,7 +315,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-25",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Карнавальная миниатюра в тёмной студии",
     "idx": 83,
     "w": 1600,
@@ -328,7 +328,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-26",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Группа в красно-синих костюмах с перьями",
     "idx": 84,
     "w": 1600,
@@ -341,7 +341,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-27",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Три солистки в сине-розовых перьях, сцена",
     "idx": 99,
     "w": 1280,
@@ -354,7 +354,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-28",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Солистка в оранжевых перьях под софитами",
     "idx": 113,
     "w": 1600,
@@ -367,7 +367,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-29",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Синие перья под сценическим светом",
     "idx": 122,
     "w": 1600,
@@ -380,7 +380,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-30",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Солистка в синем костюме во дворце",
     "idx": 123,
     "w": 1200,
@@ -393,7 +393,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-31",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Солистка в синих перьях в движении",
     "idx": 125,
     "w": 1600,
@@ -406,7 +406,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-32",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Карнавальная солистка, крупный план",
     "idx": 126,
     "w": 1600,
@@ -419,7 +419,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-33",
     "cat": "carnival",
-    "catName": "Карнавал",
+    "catName": "Бразильский карнавал",
     "alt": "Синие перья в свете сцены",
     "idx": 133,
     "w": 1600,

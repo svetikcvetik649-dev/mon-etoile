@@ -20,7 +20,7 @@
   var countEl = qs('#gallery-count');
   var CAT_ORDER = ['carnival', 'folk', 'cabaret', 'swans', 'newyear', 'ethno', 'show', 'sinatra'];
   var CAT_NAMES = {
-    carnival: 'Карнавал Бразилии',
+    carnival: 'Бразильский карнавал',
     folk: 'Народные танцы',
     cabaret: 'Кабаре и варьете',
     swans: 'Белые лебеди',

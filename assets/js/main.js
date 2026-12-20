@@ -82,7 +82,25 @@
   /* ---------- Год в подвале ---------- */
   qsa('[data-year]').forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
 
-  /* Первый экран главной - статичный кадр (см. index.html), видео там не загружается. */
+  /* ---------- Первый экран главной: живое видео поверх сильного кадра ----------
+     Кадр-подложка виден сразу, видео плавно проявляется, когда пошло воспроизведение.
+     При отключённой анимации остаётся статичный кадр. */
+  var heroVideo = qs('#hero-video');
+  if (heroVideo) {
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) {
+      heroVideo.style.display = 'none';
+      heroVideo.setAttribute('preload', 'none');
+    } else {
+      heroVideo.addEventListener('playing', function () { heroVideo.classList.add('is-playing'); });
+      heroVideo.preload = 'auto';
+      try { heroVideo.load(); } catch (err) {}
+      var heroPlay = heroVideo.play();
+      if (heroPlay && typeof heroPlay.then === 'function') {
+        heroPlay.then(function () { heroVideo.classList.add('is-playing'); }).catch(function () { /* останется кадр-подложка */ });
+      }
+    }
+  }
 
   /* ---------- Лента фото на главной: стрелки ---------- */
   var strip = qs('#home-strip');

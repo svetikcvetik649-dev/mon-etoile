@@ -123,8 +123,8 @@ window.MONETOILE_VIDEOS = [
   {
     "id": "10",
     "cat": "carnival",
-    "catName": "Карнавал Бразилии",
-    "title": "Карнавал Бразилии: шоу в фиолетовом свете",
+    "catName": "Бразильский карнавал",
+    "title": "Бразильский карнавал: шоу в фиолетовом свете",
     "dur": 48,
     "orient": "h",
     "poster": "assets/video/p10.jpg",
@@ -219,8 +219,8 @@ window.MONETOILE_VIDEOS = [
   {
     "id": "18",
     "cat": "carnival",
-    "catName": "Карнавал Бразилии",
-    "title": "Карнавал Бразилии: полный номер",
+    "catName": "Бразильский карнавал",
+    "title": "Бразильский карнавал: полный номер",
     "dur": 113,
     "orient": "h",
     "poster": "assets/video/p18.jpg",
@@ -231,8 +231,8 @@ window.MONETOILE_VIDEOS = [
   {
     "id": "19",
     "cat": "carnival",
-    "catName": "Карнавал Бразилии",
-    "title": "Карнавал Бразилии во дворце",
+    "catName": "Бразильский карнавал",
+    "title": "Бразильский карнавал во дворце",
     "dur": 29,
     "orient": "h",
     "poster": "assets/video/p19.jpg",
@@ -243,8 +243,8 @@ window.MONETOILE_VIDEOS = [
   {
     "id": "20",
     "cat": "carnival",
-    "catName": "Карнавал Бразилии",
-    "title": "Карнавал Бразилии: крупный план",
+    "catName": "Бразильский карнавал",
+    "title": "Бразильский карнавал: крупный план",
     "dur": 30,
     "orient": "h",
     "poster": "assets/video/p20.jpg",
@@ -447,7 +447,7 @@ window.MONETOILE_VIDEOS = [
   {
     "id": "38",
     "cat": "carnival",
-    "catName": "Карнавал Бразилии",
+    "catName": "Бразильский карнавал",
     "title": "Карнавал: оранжевые перья",
     "dur": 48,
     "orient": "h",
