@@ -724,6 +724,13 @@ button { font: inherit; color: inherit; }
   text-transform: uppercase;
   color: rgba(245, 238, 228, 0.4);
 }
+.footer__contact a {
+  color: rgba(245, 238, 228, 0.9);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(231, 192, 131, 0.28);
+  transition: color 0.25s, border-color 0.25s;
+}
+.footer__contact a:hover { color: var(--gold); border-color: var(--gold); }
 .ph {
   color: rgba(245, 238, 228, 0.62);
   border-bottom: 1px dashed rgba(231, 192, 131, 0.5);
