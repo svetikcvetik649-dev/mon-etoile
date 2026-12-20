@@ -136,16 +136,16 @@
     '</article>';
   }
 
-  /* Подборка на главной */
+  /* Подборка на главной: по одному яркому ролику из разных жанров */
   var homeBox = qs('#home-videos');
   if (homeBox) {
-    var homeOrder = ['18', '10', '13', '04', '22'];
+    var homeOrder = ['18', '04', '13', '22', '06'];
     homeBox.innerHTML = homeOrder.map(function (id) { return byId[id]; }).filter(Boolean).map(renderVideoCard).join('');
   }
 
-  /* Страница «Видео» */
-  var videoGrid = qs('#video-grid');
-  var videoFilters = qs('#video-filters');
+  /* Страница «Видео»: все ролики одного жанра собраны в один видеоряд */
+  var videoRows = qs('#video-rows');
+  var videoJump = qs('#video-jump');
   var videoCount = qs('#video-count');
   var CATS = CAT_ORDER.map(function (c) {
     return { id: c, name: (VIDEOS.filter(function (v) { return v.cat === c; })[0] || {}).catName || c, count: VIDEOS.filter(function (v) { return v.cat === c; }).length };
@@ -157,27 +157,58 @@
     return CAT_ORDER.indexOf(a.cat) - CAT_ORDER.indexOf(b.cat);
   });
 
-  if (videoGrid) {
-    var currentCat = 'all';
-    var renderVideos = function () {
-      var list = currentCat === 'all' ? sortedVideos : sortedVideos.filter(function (v) { return v.cat === currentCat; });
-      videoGrid.innerHTML = list.map(renderVideoCard).join('');
-      if (videoCount) videoCount.textContent = 'Показано ' + list.length + ' из ' + VIDEOS.length;
-    };
-    if (videoFilters) {
-      videoFilters.innerHTML =
-        '<button type="button" class="chip is-active" data-cat="all">Все <sup>' + VIDEOS.length + '</sup></button>' +
-        CATS.map(function (c) { return '<button type="button" class="chip" data-cat="' + c.id + '">' + esc(c.name) + ' <sup>' + c.count + '</sup></button>'; }).join('');
-      videoFilters.addEventListener('click', function (e) {
-        var btn = e.target.closest('.chip');
-        if (!btn || btn.classList.contains('is-active')) return;
-        qsa('.chip', videoFilters).forEach(function (b) { b.classList.remove('is-active'); });
-        btn.classList.add('is-active');
-        currentCat = btn.getAttribute('data-cat');
-        renderVideos();
-      });
+  var ICON_PREV = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var ICON_NEXT = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  if (videoRows) {
+    videoRows.innerHTML = CATS.map(function (c, idx) {
+      var list = sortedVideos.filter(function (v) { return v.cat === c.id; });
+      return '<section class="vrow" id="row-' + c.id + '" aria-label="' + esc(c.name) + '">' +
+        '<header class="vrow__head">' +
+          '<div class="vrow__title-wrap">' +
+            '<span class="vrow__num" aria-hidden="true">' + (idx < 9 ? '0' : '') + (idx + 1) + '</span>' +
+            '<h2 class="vrow__title">' + esc(c.name) + '</h2>' +
+            '<span class="vrow__count">' + c.count + ' видео</span>' +
+          '</div>' +
+          '<div class="vrow__nav">' +
+            '<button type="button" class="strip-btn" data-row-prev aria-label="Предыдущие видео: ' + esc(c.name) + '">' + ICON_PREV + '</button>' +
+            '<button type="button" class="strip-btn" data-row-next aria-label="Следующие видео: ' + esc(c.name) + '">' + ICON_NEXT + '</button>' +
+          '</div>' +
+        '</header>' +
+        '<div class="vrow__track" tabindex="0" aria-label="Видеоряд: ' + esc(c.name) + '">' +
+          list.map(function (v, i) { return renderVideoCard(v, i); }).join('') +
+        '</div>' +
+      '</section>';
+    }).join('');
+
+    if (videoCount) videoCount.textContent = VIDEOS.length + ' роликов в ' + CATS.length + ' видеорядах';
+    if (videoJump) {
+      videoJump.innerHTML = CATS.map(function (c) {
+        return '<a class="chip" href="#row-' + c.id + '">' + esc(c.name) + ' <sup>' + c.count + '</sup></a>';
+      }).join('');
     }
-    renderVideos();
+
+    qsa('.vrow', videoRows).forEach(function (row) {
+      var track = qs('.vrow__track', row);
+      var prevBtn = qs('[data-row-prev]', row);
+      var nextBtn = qs('[data-row-next]', row);
+      if (!track) return;
+      var step = function () {
+        var card = qs('.vcard', track);
+        return card ? card.offsetWidth + 24 : 420;
+      };
+      var updateNav = function () {
+        if (!prevBtn || !nextBtn) return;
+        var max = track.scrollWidth - track.clientWidth - 2;
+        prevBtn.disabled = track.scrollLeft <= 2;
+        nextBtn.disabled = track.scrollLeft >= max;
+      };
+      if (prevBtn) prevBtn.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+      track.addEventListener('scroll', updateNav, { passive: true });
+      window.addEventListener('resize', updateNav);
+      updateNav();
+    });
   }
 
   /* Модальное окно плеера */

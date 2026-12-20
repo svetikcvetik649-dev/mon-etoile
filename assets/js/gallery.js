@@ -1,4 +1,4 @@
-/* Mon Etoile - галерея: фильтры, сетка и просмотрщик фотографий */
+﻿/* Mon Etoile - галерея: фильтры, сетка и просмотрщик фотографий */
 (function () {
   'use strict';
 
@@ -22,12 +22,12 @@
   var CAT_NAMES = {
     carnival: 'Карнавал Бразилии',
     folk: 'Народные танцы',
-    cabaret: 'Кабаре и шоу-гёрлз',
+    cabaret: 'Кабаре и варьете',
     swans: 'Белые лебеди',
     newyear: 'Новый год',
     ethno: 'Этно',
     show: 'Шоу',
-    sinatra: 'Синатра - 9 мая'
+    sinatra: '9 Мая'
   };
   var CATS = CAT_ORDER.map(function (c) {
     return { id: c, name: CAT_NAMES[c], count: PHOTOS.filter(function (p) { return p.cat === c; }).length };

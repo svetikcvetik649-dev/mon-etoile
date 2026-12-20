@@ -1,4 +1,4 @@
-/* Фотографии Mon Etoile: сгенерировано из папки «Галюсенька сайт»; 107 фото, 8 категорий */
+﻿/* Фотографии Mon Etoile: сгенерировано из папки «Галюсенька сайт»; 107 фото, 8 категорий */
 window.MONETOILE_PHOTOS = [
   {
     "slug": "carnival-01",
@@ -732,7 +732,7 @@ window.MONETOILE_PHOTOS = [
     "slug": "cabaret-01",
     "cat": "cabaret",
     "catName": "Кабаре",
-    "alt": "Шоу-гёрлз в белых перьях на сцене",
+    "alt": "Артистки кабаре в белых перьях на сцене",
     "idx": 6,
     "w": 1600,
     "h": 1066,
@@ -758,7 +758,7 @@ window.MONETOILE_PHOTOS = [
     "slug": "cabaret-03",
     "cat": "cabaret",
     "catName": "Кабаре",
-    "alt": "Шоу-гёрлз в белом на сцене",
+    "alt": "Артистки кабаре в белом на сцене",
     "idx": 31,
     "w": 1600,
     "h": 1067,
@@ -771,7 +771,7 @@ window.MONETOILE_PHOTOS = [
     "slug": "cabaret-04",
     "cat": "cabaret",
     "catName": "Кабаре",
-    "alt": "Группа шоу-гёрлз в белых перьях",
+    "alt": "Группа артисток кабаре в белых перьях",
     "idx": 32,
     "w": 1600,
     "h": 1067,
@@ -784,7 +784,7 @@ window.MONETOILE_PHOTOS = [
     "slug": "cabaret-05",
     "cat": "cabaret",
     "catName": "Кабаре",
-    "alt": "Номер в стиле Sinatra: солистка с белым веером",
+    "alt": "Кабаре-номер: солистка с белым веером",
     "idx": 34,
     "w": 1600,
     "h": 1067,
@@ -797,7 +797,7 @@ window.MONETOILE_PHOTOS = [
     "slug": "cabaret-06",
     "cat": "cabaret",
     "catName": "Кабаре",
-    "alt": "Миниатюра в стиле Sinatra на сцене",
+    "alt": "Кабаре-миниатюра на сцене",
     "idx": 36,
     "w": 1600,
     "h": 1067,
@@ -927,7 +927,7 @@ window.MONETOILE_PHOTOS = [
     "slug": "cabaret-16",
     "cat": "cabaret",
     "catName": "Кабаре",
-    "alt": "Шоу-гёрлз в трёх цветах",
+    "alt": "Кабаре в трёх цветах",
     "idx": 115,
     "w": 959,
     "h": 1280,
@@ -1329,7 +1329,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "sinatra-01",
     "cat": "sinatra",
-    "catName": "Синатра - 9 мая",
+    "catName": "9 Мая",
     "alt": "Солистка в военной форме с кружевным платочком",
     "idx": 201,
     "w": 1600,
@@ -1342,7 +1342,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "sinatra-02",
     "cat": "sinatra",
-    "catName": "Синатра - 9 мая",
+    "catName": "9 Мая",
     "alt": "Солистка в гимнастёрке и пилотке в танце",
     "idx": 202,
     "w": 1600,
@@ -1355,7 +1355,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "sinatra-03",
     "cat": "sinatra",
-    "catName": "Синатра - 9 мая",
+    "catName": "9 Мая",
     "alt": "Три солистки в военной форме: чёрно-белый кадр",
     "idx": 203,
     "w": 1600,
@@ -1368,8 +1368,8 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "sinatra-04",
     "cat": "sinatra",
-    "catName": "Синатра - 9 мая",
-    "alt": "Три солистки в военной форме у барабанной установки Sinatra",
+    "catName": "9 Мая",
+    "alt": "Три солистки в военной форме у барабанной установки",
     "idx": 204,
     "w": 1600,
     "h": 1067,
@@ -1381,7 +1381,7 @@ window.MONETOILE_PHOTOS = [
   {
     "slug": "sinatra-05",
     "cat": "sinatra",
-    "catName": "Синатра - 9 мая",
+    "catName": "9 Мая",
     "alt": "Три солистки с кружевными платочками на сцене",
     "idx": 205,
     "w": 1600,

@@ -1,4 +1,4 @@
-/* Видео Mon Etoile: сгенерировано из папки «Галюсенька сайт» */
+﻿/* Видео Mon Etoile: сгенерировано из папки «Галюсенька сайт» */
 window.MONETOILE_VIDEOS = [
   {
     "id": "00",
@@ -51,7 +51,7 @@ window.MONETOILE_VIDEOS = [
   {
     "id": "04",
     "cat": "cabaret",
-    "catName": "Кабаре и шоу-гёрлз",
+    "catName": "Кабаре и варьете",
     "title": "Кан-кан",
     "dur": 58,
     "orient": "h",
@@ -135,8 +135,8 @@ window.MONETOILE_VIDEOS = [
   {
     "id": "11",
     "cat": "cabaret",
-    "catName": "Кабаре и шоу-гёрлз",
-    "title": "Шоу-гёрлз: чёрные перья",
+    "catName": "Кабаре и варьете",
+    "title": "Кабаре: чёрные перья",
     "dur": 18,
     "orient": "h",
     "poster": "assets/video/p11.jpg",
@@ -147,8 +147,8 @@ window.MONETOILE_VIDEOS = [
   {
     "id": "12",
     "cat": "cabaret",
-    "catName": "Кабаре и шоу-гёрлз",
-    "title": "Шоу-гёрлз с веерами на банкете",
+    "catName": "Кабаре и варьете",
+    "title": "Кабаре с веерами на банкете",
     "dur": 38,
     "orient": "h",
     "poster": "assets/video/p12.jpg",
@@ -411,8 +411,8 @@ window.MONETOILE_VIDEOS = [
   {
     "id": "35",
     "cat": "cabaret",
-    "catName": "Кабаре и шоу-гёрлз",
-    "title": "Шоу-гёрлз: леопард и свет",
+    "catName": "Кабаре и варьете",
+    "title": "Кабаре: леопард и свет",
     "dur": 24,
     "orient": "h",
     "poster": "assets/video/p35.jpg",
@@ -459,8 +459,8 @@ window.MONETOILE_VIDEOS = [
   {
     "id": "39",
     "cat": "cabaret",
-    "catName": "Кабаре и шоу-гёрлз",
-    "title": "Шоу-гёрлз: репетиция в белых перьях",
+    "catName": "Кабаре и варьете",
+    "title": "Кабаре: репетиция в белых перьях",
     "dur": 41,
     "orient": "h",
     "poster": "assets/video/p39.jpg",
