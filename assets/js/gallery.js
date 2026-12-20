@@ -17,6 +17,8 @@
   if (!grid || !PHOTOS.length) return;
 
   var filtersEl = qs('#gallery-filters');
+  var foldersEl = qs('#gallery-folders');
+  var backEl = qs('#gallery-back');
   var countEl = qs('#gallery-count');
   var CAT_ORDER = ['carnival', 'folk', 'cabaret', 'swans', 'newyear', 'ethno', 'show', 'sinatra'];
   var CAT_NAMES = {
@@ -51,31 +53,108 @@
     '</button>';
   }
 
+  function folderHTML(c, idx) {
+    var list = PHOTOS.filter(function (p) { return p.cat === c.id; });
+    var covers = list.slice(0, 3);
+    return '<a class="gfolder card-enter" style="--i:' + idx + '" href="gallery.html?cat=' + c.id + '" data-folder="' + c.id + '" aria-label="Открыть папку: ' + esc(c.name) + ', ' + c.count + ' фото">' +
+      '<span class="gfolder__preview">' +
+        covers.map(function (p, i) {
+          return '<img src="' + p.sm + '" srcset="' + p.sm + ' ' + p.sw + 'w, ' + p.lg + ' ' + p.w + 'w" sizes="(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 30vw" alt="" loading="lazy" decoding="async"' + (i === 0 ? '' : ' class="gfolder__extra"') + '>';
+        }).join('') +
+      '</span>' +
+      '<span class="gfolder__body">' +
+        '<span class="gfolder__name">' + esc(c.name) + '</span>' +
+        '<span class="gfolder__meta"><span>' + c.count + ' фото</span><span class="gfolder__open">Открыть →</span></span>' +
+      '</span>' +
+    '</a>';
+  }
+
+  function syncChips() {
+    if (!filtersEl) return;
+    qsa('.chip', filtersEl).forEach(function (b) {
+      b.classList.toggle('is-active', b.getAttribute('data-cat') === current);
+    });
+  }
+
+  function pushUrl(cat) {
+    try {
+      var url = window.location.pathname + (cat === 'all' ? '' : '?cat=' + encodeURIComponent(cat));
+      window.history.pushState({ cat: cat }, '', url);
+    } catch (err) {}
+  }
+
   function render() {
-    visible = current === 'all' ? PHOTOS.slice() : PHOTOS.filter(function (p) { return p.cat === current; });
-    grid.innerHTML = visible.map(itemHTML).join('');
-    if (countEl) {
-      countEl.textContent = current === 'all'
-        ? 'Все фото: ' + PHOTOS.length
-        : CAT_NAMES[current] + ': ' + visible.length + ' из ' + PHOTOS.length;
+    if (current === 'all') {
+      visible = [];
+      if (foldersEl) {
+        foldersEl.innerHTML = CATS.map(folderHTML).join('');
+        foldersEl.hidden = false;
+      }
+      grid.hidden = true;
+      grid.innerHTML = '';
+      if (backEl) backEl.hidden = true;
+      if (countEl) countEl.textContent = CATS.length + ' папок · ' + PHOTOS.length + ' фото';
+    } else {
+      visible = PHOTOS.filter(function (p) { return p.cat === current; });
+      if (foldersEl) {
+        foldersEl.hidden = true;
+        foldersEl.innerHTML = '';
+      }
+      grid.hidden = false;
+      grid.innerHTML = visible.map(itemHTML).join('');
+      if (backEl) backEl.hidden = false;
+      if (countEl) countEl.textContent = CAT_NAMES[current] + ': ' + visible.length + ' фото';
+    }
+    syncChips();
+  }
+
+  function openFolder(cat, push) {
+    if (cat !== 'all' && !CATS.some(function (c) { return c.id === cat; })) return;
+    current = cat;
+    if (push) pushUrl(cat);
+    render();
+    var section = qs('.gallery-page');
+    if (section && push) {
+      var top = section.getBoundingClientRect().top + window.scrollY - 130;
+      try { window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' }); } catch (err) { window.scrollTo(0, Math.max(0, top)); }
     }
   }
 
   if (filtersEl) {
     filtersEl.innerHTML =
-      '<button type="button" class="chip' + (current === 'all' ? ' is-active' : '') + '" data-cat="all">Все <sup>' + PHOTOS.length + '</sup></button>' +
+      '<button type="button" class="chip' + (current === 'all' ? ' is-active' : '') + '" data-cat="all">Все папки <sup>' + PHOTOS.length + '</sup></button>' +
       CATS.map(function (c) {
         return '<button type="button" class="chip' + (current === c.id ? ' is-active' : '') + '" data-cat="' + c.id + '">' + esc(c.name) + ' <sup>' + c.count + '</sup></button>';
       }).join('');
     filtersEl.addEventListener('click', function (e) {
       var btn = e.target.closest('.chip');
       if (!btn || btn.classList.contains('is-active')) return;
-      qsa('.chip', filtersEl).forEach(function (b) { b.classList.remove('is-active'); });
-      btn.classList.add('is-active');
-      current = btn.getAttribute('data-cat');
-      render();
+      openFolder(btn.getAttribute('data-cat'), true);
     });
   }
+
+  if (foldersEl) {
+    foldersEl.addEventListener('click', function (e) {
+      var link = e.target.closest('[data-folder]');
+      if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      openFolder(link.getAttribute('data-folder'), true);
+    });
+  }
+  if (backEl) {
+    backEl.addEventListener('click', function (e) {
+      e.preventDefault();
+      openFolder('all', true);
+    });
+  }
+  window.addEventListener('popstate', function () {
+    var cat = 'all';
+    try {
+      var wanted = new URLSearchParams(window.location.search).get('cat');
+      if (wanted && CATS.some(function (c) { return c.id === wanted; })) cat = wanted;
+    } catch (err) {}
+    openFolder(cat, false);
+  });
 
   render();
 

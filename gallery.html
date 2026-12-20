@@ -73,10 +73,10 @@
         </ol>
         <p class="eyebrow">Фотогалерея</p>
         <h1 class="page-hero__title">Кадры <em>со сцены</em></h1>
-        <p class="page-hero__lead">107 фотографий: бразильский карнавал, народные танцы, кабаре, белые лебеди, Новый год, этно, отдельные номера и ретро-программа «9 Мая». Нажмите на кадр, чтобы открыть его во весь экран.</p>
+        <p class="page-hero__lead">107 фотографий, разложенных по папкам-жанрам: бразильский карнавал, народные танцы, кабаре и варьете, белые лебеди, Новый год, этно, шоу и «9 Мая». Откройте папку и нажмите на кадр, чтобы увеличить его.</p>
         <ul class="page-hero__meta">
           <li>107 фото</li>
-          <li>8 категорий</li>
+          <li>8 папок</li>
           <li>Сцена, праздники, закулисье</li>
         </ul>
       </div>
@@ -84,17 +84,26 @@
 
     <div class="filters-wrap">
       <div class="container">
-        <div class="filters" id="gallery-filters" role="group" aria-label="Фильтр фотографий по категории">
-          <!-- Кнопки-фильтры собираются из assets/js/photo-data.js -->
+        <div class="filters" id="gallery-filters" role="group" aria-label="Папки по жанрам">
+          <!-- Кнопки-папки собираются из assets/js/photo-data.js -->
         </div>
       </div>
     </div>
 
-    <section class="section section--ivory gallery-page" aria-label="Фотографии">
+    <section class="section section--ivory gallery-page" aria-label="Фотографии по жанрам">
       <div class="container">
-        <p class="gallery-count" id="gallery-count" role="status" aria-live="polite">Загрузка фотографий...</p>
-        <div class="masonry" id="gallery-grid">
-          <!-- Фото собираются из assets/js/photo-data.js -->
+        <div class="gallery-head">
+          <p class="gallery-count" id="gallery-count" role="status" aria-live="polite">Загрузка фотографий...</p>
+          <a class="link-arrow link-arrow--dark gallery-back" href="gallery.html" id="gallery-back" hidden>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Все папки
+          </a>
+        </div>
+        <div class="folders" id="gallery-folders" aria-label="Папки по жанрам">
+          <!-- Папки-жанры собираются из assets/js/photo-data.js -->
+        </div>
+        <div class="masonry" id="gallery-grid" hidden>
+          <!-- Фото выбранной папки собираются из assets/js/photo-data.js -->
         </div>
         <noscript>
           <p class="gallery-empty">Для просмотра галереи включите, пожалуйста, JavaScript в браузере.</p>
