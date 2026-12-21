@@ -129,7 +129,7 @@
   var VIDEOS = window.MONETOILE_VIDEOS || [];
   if (!VIDEOS.length) return;
 
-  var CAT_ORDER = ['antre', 'carnival', 'east', 'brazil', 'cancan', 'latin', 'wild', 'boogie', 'khokhloma', 'gypsy', 'russian', 'gatsby', 'swans', 'newyear', 'snegurochki', 'sinatra', 'led', 'other'];
+  var CAT_ORDER = ['antre', 'swans', 'carnival', 'samba', 'brazil', 'east', 'khokhloma', 'cancan', 'latin', 'wild', 'boogie', 'gypsy', 'russian', 'gatsby', 'newyear', 'sinatra', 'led', 'other', 'snegurochki', 'snowbirds'];
   var byId = {};
   VIDEOS.forEach(function (v) { byId[v.id] = v; });
 

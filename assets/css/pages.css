@@ -905,6 +905,20 @@
 .field textarea { color-scheme: dark; }
 .field input[type="date"] { min-height: 50px; }
 
+/* Компактная шапка страниц с видеорядами: первый ряд виден сразу */
+
+.page-hero--rows {
+  padding-top: calc(68px + clamp(28px, 3.2vw, 48px));
+  padding-bottom: clamp(26px, 3vw, 40px);
+}
+.page-hero--rows .page-hero__crumbs { margin-bottom: 14px; }
+.page-hero--rows .page-hero__title { margin-bottom: 14px; }
+.page-hero--rows .page-hero__lead { max-width: 86ch; }
+.page-hero--rows .page-hero__meta { margin-top: 18px; }
+@media (max-width: 760px) {
+  .page-hero--rows { padding-top: calc(62px + 28px); padding-bottom: 26px; }
+}
+
 /* ---------- Галерея: папки по жанрам ---------- */
 
 .gallery-head {
