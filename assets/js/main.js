@@ -199,7 +199,8 @@
       '</section>';
     }).join('');
 
-    if (videoCount) videoCount.textContent = VIDEOS.length + ' роликов в ' + CATS.length + ' видеорядах';
+    var rowVideosCount = VIDEOS.filter(function (v) { return CAT_ORDER.indexOf(v.cat) !== -1; }).length;
+    if (videoCount) videoCount.textContent = rowVideosCount + ' роликов в ' + CATS.length + ' видеорядах';
     if (videoJump) {
       videoJump.innerHTML = CATS.map(function (c) {
         return '<a class="chip" href="#row-' + c.id + '">' + esc(c.name) + ' <sup>' + c.count + '</sup></a>';

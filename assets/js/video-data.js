@@ -1,4 +1,4 @@
-/* Видео Mon Etoile: 40 роликов, 14 видеорядов по номерам */
+/* Видео Mon Etoile: 43 ролика, 14 видеорядов + Актуальное */
 window.MONETOILE_VIDEOS = [
   {
     "id": "39",
@@ -47,6 +47,18 @@ window.MONETOILE_VIDEOS = [
     "src": "assets/video/v31.mp4",
     "featured": false,
     "original": "VID_20241205_141542_416.mp4.mov"
+  },
+  {
+    "id": "42",
+    "cat": "carnival",
+    "catName": "Бразильский карнавал",
+    "title": "Бразильский карнавал: синие и розовые перья",
+    "dur": 19,
+    "orient": "v",
+    "poster": "assets/video/p42.jpg",
+    "src": "assets/video/v42.mp4",
+    "featured": true,
+    "original": "VID_20261221_222607_952.mp4"
   },
   {
     "id": "10",
@@ -397,6 +409,18 @@ window.MONETOILE_VIDEOS = [
     "original": "HnVideoEditor_2026_01_28_215124469.mp4"
   },
   {
+    "id": "43",
+    "cat": "newyear",
+    "catName": "Новогодний",
+    "title": "Новогодний: Снегурочки в красном на празднике",
+    "dur": 6,
+    "orient": "v",
+    "poster": "assets/video/p43.jpg",
+    "src": "assets/video/v43.mp4",
+    "featured": true,
+    "original": "IMG_4009.MOV"
+  },
+  {
     "id": "07",
     "cat": "newyear",
     "catName": "Новогодний",
@@ -479,5 +503,17 @@ window.MONETOILE_VIDEOS = [
     "src": "assets/video/v15.mp4",
     "featured": false,
     "original": "IMG_8464.MOV.mov"
+  },
+  {
+    "id": "44",
+    "cat": "actual",
+    "catName": "Актуальное",
+    "title": "Актуальное: действующий состав на выступлении",
+    "dur": 166,
+    "orient": "v",
+    "poster": "assets/video/p44.jpg",
+    "src": "assets/video/v44.mp4",
+    "featured": true,
+    "original": "VID_20261221_182753_973.mp4"
   }
 ];

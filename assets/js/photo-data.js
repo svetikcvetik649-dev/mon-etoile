@@ -1,4 +1,4 @@
-/* Фотографии Mon Etoile: 104 фото, 15 видеорядов по номерам */
+/* Фотографии Mon Etoile: 106 фото, 15 видеорядов по номерам */
 window.MONETOILE_PHOTOS = [
   {
     "slug": "cabaret-01",
@@ -844,6 +844,32 @@ window.MONETOILE_PHOTOS = [
     "sh": 720,
     "lg": "assets/img/photos/folk-21-lg.jpg",
     "sm": "assets/img/photos/folk-21-sm.jpg"
+  },
+  {
+    "slug": "khokhloma-10",
+    "cat": "khokhloma",
+    "catName": "Хохлома",
+    "alt": "Хохлома: три солистки в жёлто-красных сарафанах на улице",
+    "idx": 401,
+    "w": 1200,
+    "h": 1600,
+    "sw": 540,
+    "sh": 720,
+    "lg": "assets/img/photos/khokhloma-10-lg.jpg",
+    "sm": "assets/img/photos/khokhloma-10-sm.jpg"
+  },
+  {
+    "slug": "khokhloma-11",
+    "cat": "khokhloma",
+    "catName": "Хохлома",
+    "alt": "Хохлома: солистки в расписных кокошниках, крупный план",
+    "idx": 402,
+    "w": 1200,
+    "h": 1600,
+    "sw": 540,
+    "sh": 720,
+    "lg": "assets/img/photos/khokhloma-11-lg.jpg",
+    "sm": "assets/img/photos/khokhloma-11-sm.jpg"
   },
   {
     "slug": "cabaret-09",
