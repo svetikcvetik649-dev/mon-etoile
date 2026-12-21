@@ -1,4 +1,4 @@
-/* Фотографии Mon Etoile: 104 фото, 19 папок по портфолио */
+/* Фотографии Mon Etoile: 104 фото, 15 видеорядов по номерам */
 window.MONETOILE_PHOTOS = [
   {
     "slug": "cabaret-01",
@@ -53,6 +53,19 @@ window.MONETOILE_PHOTOS = [
     "sm": "assets/img/photos/cabaret-04-sm.jpg"
   },
   {
+    "slug": "swans-03",
+    "cat": "antre",
+    "catName": "Антре",
+    "alt": "Антре: белые перья и крылья на террасе",
+    "idx": 38,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/swans-03-lg.jpg",
+    "sm": "assets/img/photos/swans-03-sm.jpg"
+  },
+  {
     "slug": "swans-14",
     "cat": "antre",
     "catName": "Антре",
@@ -66,17 +79,30 @@ window.MONETOILE_PHOTOS = [
     "sm": "assets/img/photos/swans-14-sm.jpg"
   },
   {
-    "slug": "swans-03",
-    "cat": "antre",
-    "catName": "Антре",
-    "alt": "Антре: белые перья и крылья на террасе",
-    "idx": 38,
+    "slug": "swans-01",
+    "cat": "swans",
+    "catName": "Лебеди",
+    "alt": "Лебеди: светящиеся крылья и свадебная пара в дыму",
+    "idx": 21,
     "w": 1600,
-    "h": 1067,
+    "h": 1068,
     "sw": 720,
     "sh": 480,
-    "lg": "assets/img/photos/swans-03-lg.jpg",
-    "sm": "assets/img/photos/swans-03-sm.jpg"
+    "lg": "assets/img/photos/swans-01-lg.jpg",
+    "sm": "assets/img/photos/swans-01-sm.jpg"
+  },
+  {
+    "slug": "swans-02",
+    "cat": "swans",
+    "catName": "Лебеди",
+    "alt": "Лебеди: светящиеся крылья, свадебная пара и дым",
+    "idx": 22,
+    "w": 1600,
+    "h": 1068,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/swans-02-lg.jpg",
+    "sm": "assets/img/photos/swans-02-sm.jpg"
   },
   {
     "slug": "swans-04",
@@ -103,6 +129,19 @@ window.MONETOILE_PHOTOS = [
     "sh": 480,
     "lg": "assets/img/photos/swans-05-lg.jpg",
     "sm": "assets/img/photos/swans-05-sm.jpg"
+  },
+  {
+    "slug": "swans-06",
+    "cat": "swans",
+    "catName": "Лебеди",
+    "alt": "Лебеди: белые крылья и дым на банкете",
+    "idx": 50,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/swans-06-lg.jpg",
+    "sm": "assets/img/photos/swans-06-sm.jpg"
   },
   {
     "slug": "swans-07",
@@ -181,19 +220,6 @@ window.MONETOILE_PHOTOS = [
     "sh": 480,
     "lg": "assets/img/photos/swans-15-lg.jpg",
     "sm": "assets/img/photos/swans-15-sm.jpg"
-  },
-  {
-    "slug": "swans-06",
-    "cat": "swans",
-    "catName": "Лебеди",
-    "alt": "Лебеди: белые крылья и дым на банкете",
-    "idx": 50,
-    "w": 1600,
-    "h": 1067,
-    "sw": 720,
-    "sh": 480,
-    "lg": "assets/img/photos/swans-06-lg.jpg",
-    "sm": "assets/img/photos/swans-06-sm.jpg"
   },
   {
     "slug": "carnival-01",
@@ -404,6 +430,32 @@ window.MONETOILE_PHOTOS = [
     "sm": "assets/img/photos/carnival-23-sm.jpg"
   },
   {
+    "slug": "folk-10",
+    "cat": "carnival",
+    "catName": "Бразильский карнавал",
+    "alt": "Бразильский карнавал: три солистки в синих и красных перьях",
+    "idx": 77,
+    "w": 1103,
+    "h": 1600,
+    "sw": 496,
+    "sh": 720,
+    "lg": "assets/img/photos/folk-10-lg.jpg",
+    "sm": "assets/img/photos/folk-10-sm.jpg"
+  },
+  {
+    "slug": "folk-19",
+    "cat": "carnival",
+    "catName": "Бразильский карнавал",
+    "alt": "Бразильский карнавал: солистки в синих, красных и зелёных перьях",
+    "idx": 116,
+    "w": 1600,
+    "h": 1066,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/folk-19-lg.jpg",
+    "sm": "assets/img/photos/folk-19-sm.jpg"
+  },
+  {
     "slug": "carnival-29",
     "cat": "carnival",
     "catName": "Бразильский карнавал",
@@ -469,36 +521,10 @@ window.MONETOILE_PHOTOS = [
     "sm": "assets/img/photos/carnival-33-sm.jpg"
   },
   {
-    "slug": "folk-10",
-    "cat": "carnival",
-    "catName": "Бразильский карнавал",
-    "alt": "Бразильский карнавал: три солистки в синих и красных перьях",
-    "idx": 77,
-    "w": 1103,
-    "h": 1600,
-    "sw": 496,
-    "sh": 720,
-    "lg": "assets/img/photos/folk-10-lg.jpg",
-    "sm": "assets/img/photos/folk-10-sm.jpg"
-  },
-  {
-    "slug": "folk-19",
-    "cat": "carnival",
-    "catName": "Бразильский карнавал",
-    "alt": "Бразильский карнавал: солистки в синих, красных и зелёных перьях",
-    "idx": 116,
-    "w": 1600,
-    "h": 1066,
-    "sw": 720,
-    "sh": 480,
-    "lg": "assets/img/photos/folk-19-lg.jpg",
-    "sm": "assets/img/photos/folk-19-sm.jpg"
-  },
-  {
     "slug": "samba-01",
-    "cat": "samba",
-    "catName": "Бразильская самба",
-    "alt": "Бразильская самба: солистка в синем костюме за кулисами",
+    "cat": "carnival",
+    "catName": "Бразильский карнавал",
+    "alt": "Бразильский карнавал: солистка в синем костюме за кулисами",
     "idx": 301,
     "w": 854,
     "h": 480,
@@ -509,9 +535,9 @@ window.MONETOILE_PHOTOS = [
   },
   {
     "slug": "samba-02",
-    "cat": "samba",
-    "catName": "Бразильская самба",
-    "alt": "Бразильская самба: танец в перьях",
+    "cat": "carnival",
+    "catName": "Бразильский карнавал",
+    "alt": "Бразильский карнавал: танец в перьях",
     "idx": 302,
     "w": 854,
     "h": 480,
@@ -522,9 +548,9 @@ window.MONETOILE_PHOTOS = [
   },
   {
     "slug": "samba-03",
-    "cat": "samba",
-    "catName": "Бразильская самба",
-    "alt": "Бразильская самба: солистка в движении",
+    "cat": "carnival",
+    "catName": "Бразильский карнавал",
+    "alt": "Бразильский карнавал: солистка в движении",
     "idx": 303,
     "w": 854,
     "h": 480,
@@ -535,9 +561,9 @@ window.MONETOILE_PHOTOS = [
   },
   {
     "slug": "carnival-02",
-    "cat": "brazil",
-    "catName": "Бразилия",
-    "alt": "Солистка в карнавальном костюме с оранжево-фиолетовыми перьями",
+    "cat": "samba",
+    "catName": "Бразильская самба",
+    "alt": "Бразильская самба: солистка в карнавальном костюме с оранжево-фиолетовыми перьями",
     "idx": 23,
     "w": 1600,
     "h": 1068,
@@ -548,9 +574,9 @@ window.MONETOILE_PHOTOS = [
   },
   {
     "slug": "carnival-15",
-    "cat": "brazil",
-    "catName": "Бразилия",
-    "alt": "Солистка в оранжевых перьях",
+    "cat": "samba",
+    "catName": "Бразильская самба",
+    "alt": "Бразильская самба: солистка в оранжевых перьях",
     "idx": 57,
     "w": 1066,
     "h": 1600,
@@ -561,9 +587,9 @@ window.MONETOILE_PHOTOS = [
   },
   {
     "slug": "carnival-16",
-    "cat": "brazil",
-    "catName": "Бразилия",
-    "alt": "Портрет солистки в оранжевых перьях",
+    "cat": "samba",
+    "catName": "Бразильская самба",
+    "alt": "Бразильская самба: портрет солистки в оранжевых перьях",
     "idx": 58,
     "w": 1066,
     "h": 1600,
@@ -574,9 +600,9 @@ window.MONETOILE_PHOTOS = [
   },
   {
     "slug": "carnival-17",
-    "cat": "brazil",
-    "catName": "Бразилия",
-    "alt": "Три солистки в оранжевых перьях на улице",
+    "cat": "samba",
+    "catName": "Бразильская самба",
+    "alt": "Бразильская самба: три солистки в оранжевых перьях на улице",
     "idx": 59,
     "w": 1600,
     "h": 1066,
@@ -587,8 +613,8 @@ window.MONETOILE_PHOTOS = [
   },
   {
     "slug": "carnival-18",
-    "cat": "brazil",
-    "catName": "Бразилия",
+    "cat": "samba",
+    "catName": "Бразильская самба",
     "alt": "Карнавальная солистка в оранжевых перьях",
     "idx": 61,
     "w": 960,
@@ -600,9 +626,9 @@ window.MONETOILE_PHOTOS = [
   },
   {
     "slug": "carnival-28",
-    "cat": "brazil",
-    "catName": "Бразилия",
-    "alt": "Солистка в оранжевых перьях под софитами",
+    "cat": "samba",
+    "catName": "Бразильская самба",
+    "alt": "Бразильская самба: солистка в оранжевых перьях под софитами",
     "idx": 113,
     "w": 1600,
     "h": 1066,
@@ -638,6 +664,45 @@ window.MONETOILE_PHOTOS = [
     "sm": "assets/img/photos/carnival-05-sm.jpg"
   },
   {
+    "slug": "show-01",
+    "cat": "east",
+    "catName": "Восток",
+    "alt": "Восток: солистка в синем платье в фиолетовом свете",
+    "idx": 117,
+    "w": 1067,
+    "h": 1600,
+    "sw": 480,
+    "sh": 720,
+    "lg": "assets/img/photos/show-01-lg.jpg",
+    "sm": "assets/img/photos/show-01-sm.jpg"
+  },
+  {
+    "slug": "show-02",
+    "cat": "east",
+    "catName": "Восток",
+    "alt": "Восток: синие крылья в сценическом свете",
+    "idx": 118,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/show-02-lg.jpg",
+    "sm": "assets/img/photos/show-02-sm.jpg"
+  },
+  {
+    "slug": "show-03",
+    "cat": "east",
+    "catName": "Восток",
+    "alt": "Восток: солистка в тёмно-синем платье на сцене",
+    "idx": 119,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/show-03-lg.jpg",
+    "sm": "assets/img/photos/show-03-sm.jpg"
+  },
+  {
     "slug": "ethno-07",
     "cat": "east",
     "catName": "Восток",
@@ -649,6 +714,19 @@ window.MONETOILE_PHOTOS = [
     "sh": 720,
     "lg": "assets/img/photos/ethno-07-lg.jpg",
     "sm": "assets/img/photos/ethno-07-sm.jpg"
+  },
+  {
+    "slug": "cabaret-17",
+    "cat": "east",
+    "catName": "Восток",
+    "alt": "Восток: солистки в тёмных костюмах на полу, чёрно-белый кадр",
+    "idx": 121,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/cabaret-17-lg.jpg",
+    "sm": "assets/img/photos/cabaret-17-sm.jpg"
   },
   {
     "slug": "folk-05",
@@ -768,6 +846,19 @@ window.MONETOILE_PHOTOS = [
     "sm": "assets/img/photos/folk-21-sm.jpg"
   },
   {
+    "slug": "cabaret-09",
+    "cat": "cancan",
+    "catName": "Кан-кан",
+    "alt": "Кан-кан: красные и синие костюмы",
+    "idx": 41,
+    "w": 1280,
+    "h": 1600,
+    "sw": 576,
+    "sh": 720,
+    "lg": "assets/img/photos/cabaret-09-lg.jpg",
+    "sm": "assets/img/photos/cabaret-09-sm.jpg"
+  },
+  {
     "slug": "carnival-24",
     "cat": "cancan",
     "catName": "Кан-кан",
@@ -807,17 +898,17 @@ window.MONETOILE_PHOTOS = [
     "sm": "assets/img/photos/carnival-26-sm.jpg"
   },
   {
-    "slug": "cabaret-09",
+    "slug": "folk-22",
     "cat": "cancan",
     "catName": "Кан-кан",
-    "alt": "Кан-кан: красные и синие костюмы",
-    "idx": 41,
-    "w": 1280,
-    "h": 1600,
-    "sw": 576,
-    "sh": 720,
-    "lg": "assets/img/photos/cabaret-09-lg.jpg",
-    "sm": "assets/img/photos/cabaret-09-sm.jpg"
+    "alt": "Кан-кан: красные и разноцветные юбки на свадьбе",
+    "idx": 131,
+    "w": 1600,
+    "h": 1067,
+    "sw": 720,
+    "sh": 480,
+    "lg": "assets/img/photos/folk-22-lg.jpg",
+    "sm": "assets/img/photos/folk-22-sm.jpg"
   },
   {
     "slug": "folk-23",
@@ -1093,19 +1184,6 @@ window.MONETOILE_PHOTOS = [
     "sm": "assets/img/photos/folk-18-sm.jpg"
   },
   {
-    "slug": "folk-22",
-    "cat": "gypsy",
-    "catName": "Цыганский",
-    "alt": "Цыганский танец в банкетном зале",
-    "idx": 131,
-    "w": 1600,
-    "h": 1067,
-    "sw": 720,
-    "sh": 480,
-    "lg": "assets/img/photos/folk-22-lg.jpg",
-    "sm": "assets/img/photos/folk-22-sm.jpg"
-  },
-  {
     "slug": "folk-11",
     "cat": "russian",
     "catName": "Русский",
@@ -1145,17 +1223,17 @@ window.MONETOILE_PHOTOS = [
     "sm": "assets/img/photos/folk-13-sm.jpg"
   },
   {
-    "slug": "cabaret-17",
-    "cat": "gatsby",
-    "catName": "Гетсби",
-    "alt": "Гетсби: джазовая миниатюра на полу, чёрно-белый кадр",
-    "idx": 121,
-    "w": 1600,
-    "h": 1067,
-    "sw": 720,
-    "sh": 480,
-    "lg": "assets/img/photos/cabaret-17-lg.jpg",
-    "sm": "assets/img/photos/cabaret-17-sm.jpg"
+    "slug": "newyear-01",
+    "cat": "newyear",
+    "catName": "Новогодний",
+    "alt": "Снегурочки в красных шубах",
+    "idx": 56,
+    "w": 854,
+    "h": 1280,
+    "sw": 480,
+    "sh": 720,
+    "lg": "assets/img/photos/newyear-01-lg.jpg",
+    "sm": "assets/img/photos/newyear-01-sm.jpg"
   },
   {
     "slug": "newyear-02",
@@ -1169,6 +1247,19 @@ window.MONETOILE_PHOTOS = [
     "sh": 720,
     "lg": "assets/img/photos/newyear-02-lg.jpg",
     "sm": "assets/img/photos/newyear-02-sm.jpg"
+  },
+  {
+    "slug": "newyear-03",
+    "cat": "newyear",
+    "catName": "Новогодний",
+    "alt": "Снегурочка на сцене",
+    "idx": 90,
+    "w": 854,
+    "h": 1280,
+    "sw": 480,
+    "sh": 720,
+    "lg": "assets/img/photos/newyear-03-lg.jpg",
+    "sm": "assets/img/photos/newyear-03-sm.jpg"
   },
   {
     "slug": "sinatra-01",
@@ -1234,97 +1325,6 @@ window.MONETOILE_PHOTOS = [
     "sh": 480,
     "lg": "assets/img/photos/sinatra-05-lg.jpg",
     "sm": "assets/img/photos/sinatra-05-sm.jpg"
-  },
-  {
-    "slug": "show-01",
-    "cat": "led",
-    "catName": "LED-шоу",
-    "alt": "LED-шоу: солистка в синем платье в фиолетовом свете",
-    "idx": 117,
-    "w": 1067,
-    "h": 1600,
-    "sw": 480,
-    "sh": 720,
-    "lg": "assets/img/photos/show-01-lg.jpg",
-    "sm": "assets/img/photos/show-01-sm.jpg"
-  },
-  {
-    "slug": "show-02",
-    "cat": "led",
-    "catName": "LED-шоу",
-    "alt": "LED-шоу: синие крылья в сценическом свете",
-    "idx": 118,
-    "w": 1600,
-    "h": 1067,
-    "sw": 720,
-    "sh": 480,
-    "lg": "assets/img/photos/show-02-lg.jpg",
-    "sm": "assets/img/photos/show-02-sm.jpg"
-  },
-  {
-    "slug": "show-03",
-    "cat": "led",
-    "catName": "LED-шоу",
-    "alt": "LED-шоу: солистка в тёмно-синем платье на сцене",
-    "idx": 119,
-    "w": 1600,
-    "h": 1067,
-    "sw": 720,
-    "sh": 480,
-    "lg": "assets/img/photos/show-03-lg.jpg",
-    "sm": "assets/img/photos/show-03-sm.jpg"
-  },
-  {
-    "slug": "newyear-01",
-    "cat": "snegurochki",
-    "catName": "Снегурочки",
-    "alt": "Снегурочки в красных шубах",
-    "idx": 56,
-    "w": 854,
-    "h": 1280,
-    "sw": 480,
-    "sh": 720,
-    "lg": "assets/img/photos/newyear-01-lg.jpg",
-    "sm": "assets/img/photos/newyear-01-sm.jpg"
-  },
-  {
-    "slug": "newyear-03",
-    "cat": "snegurochki",
-    "catName": "Снегурочки",
-    "alt": "Снегурочка на сцене",
-    "idx": 90,
-    "w": 854,
-    "h": 1280,
-    "sw": 480,
-    "sh": 720,
-    "lg": "assets/img/photos/newyear-03-lg.jpg",
-    "sm": "assets/img/photos/newyear-03-sm.jpg"
-  },
-  {
-    "slug": "swans-01",
-    "cat": "snowbirds",
-    "catName": "Снежные птицы",
-    "alt": "Снежные птицы: светящиеся крылья и свадебная пара в дыму",
-    "idx": 21,
-    "w": 1600,
-    "h": 1068,
-    "sw": 720,
-    "sh": 480,
-    "lg": "assets/img/photos/swans-01-lg.jpg",
-    "sm": "assets/img/photos/swans-01-sm.jpg"
-  },
-  {
-    "slug": "swans-02",
-    "cat": "snowbirds",
-    "catName": "Снежные птицы",
-    "alt": "Снежные птицы: светящиеся крылья, свадебная пара и дым",
-    "idx": 22,
-    "w": 1600,
-    "h": 1068,
-    "sw": 720,
-    "sh": 480,
-    "lg": "assets/img/photos/swans-02-lg.jpg",
-    "sm": "assets/img/photos/swans-02-sm.jpg"
   },
   {
     "slug": "swans-11",

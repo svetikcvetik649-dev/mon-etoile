@@ -129,7 +129,7 @@
   var VIDEOS = window.MONETOILE_VIDEOS || [];
   if (!VIDEOS.length) return;
 
-  var CAT_ORDER = ['antre', 'swans', 'carnival', 'samba', 'brazil', 'east', 'khokhloma', 'cancan', 'latin', 'wild', 'boogie', 'gypsy', 'russian', 'gatsby', 'newyear', 'sinatra', 'led', 'other', 'snegurochki', 'snowbirds'];
+  var CAT_ORDER = ['antre', 'swans', 'carnival', 'samba', 'east', 'khokhloma', 'cancan', 'latin', 'wild', 'boogie', 'gypsy', 'gatsby', 'newyear', 'snowbirds'];
   var byId = {};
   VIDEOS.forEach(function (v) { byId[v.id] = v; });
 
@@ -157,7 +157,7 @@
   /* Подборка на главной: по одному яркому ролику из разных жанров */
   var homeBox = qs('#home-videos');
   if (homeBox) {
-    var homeOrder = ['18', '04', '13', '36', '06'];
+    var homeOrder = ['38', '04', '13', '36', '06'];
     homeBox.innerHTML = homeOrder.map(function (id) { return byId[id]; }).filter(Boolean).map(renderVideoCard).join('');
   }
 

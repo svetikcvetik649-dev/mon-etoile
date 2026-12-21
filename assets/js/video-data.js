@@ -1,4 +1,4 @@
-/* Видео Mon Etoile: 40 роликов, 17 видеорядов по портфолио */
+/* Видео Mon Etoile: 40 роликов, 14 видеорядов по номерам */
 window.MONETOILE_VIDEOS = [
   {
     "id": "39",
@@ -86,9 +86,9 @@ window.MONETOILE_VIDEOS = [
   },
   {
     "id": "18",
-    "cat": "samba",
-    "catName": "Бразильская самба",
-    "title": "Бразильская самба: полный номер",
+    "cat": "carnival",
+    "catName": "Бразильский карнавал",
+    "title": "Бразильский карнавал: полный номер",
     "dur": 113,
     "orient": "h",
     "poster": "assets/video/p18.jpg",
@@ -97,10 +97,22 @@ window.MONETOILE_VIDEOS = [
     "original": "MONETOILE_BRAZILIYA.mp4"
   },
   {
+    "id": "38",
+    "cat": "samba",
+    "catName": "Бразильская самба",
+    "title": "Бразильская самба: оранжевые перья",
+    "dur": 48,
+    "orient": "h",
+    "poster": "assets/video/p38.jpg",
+    "src": "assets/video/v38.mp4",
+    "featured": false,
+    "original": "VID-20210223-WA0028.mp4"
+  },
+  {
     "id": "16",
-    "cat": "brazil",
-    "catName": "Бразилия",
-    "title": "Бразилия: интерактив с гостями",
+    "cat": "samba",
+    "catName": "Бразильская самба",
+    "title": "Бразильская самба: интерактив с гостями",
     "dur": 6,
     "orient": "sq",
     "poster": "assets/video/p16.jpg",
@@ -110,27 +122,15 @@ window.MONETOILE_VIDEOS = [
   },
   {
     "id": "27",
-    "cat": "brazil",
-    "catName": "Бразилия",
-    "title": "Бразилия: выход на банкете",
+    "cat": "samba",
+    "catName": "Бразильская самба",
+    "title": "Бразильская самба: выход на банкете",
     "dur": 22,
     "orient": "h",
     "poster": "assets/video/p27.jpg",
     "src": "assets/video/v27.mp4",
     "featured": false,
     "original": "VID_20241011_194111.mp4"
-  },
-  {
-    "id": "38",
-    "cat": "brazil",
-    "catName": "Бразилия",
-    "title": "Бразилия: оранжевые перья",
-    "dur": 48,
-    "orient": "h",
-    "poster": "assets/video/p38.jpg",
-    "src": "assets/video/v38.mp4",
-    "featured": false,
-    "original": "VID-20210223-WA0028.mp4"
   },
   {
     "id": "25",
@@ -155,6 +155,54 @@ window.MONETOILE_VIDEOS = [
     "src": "assets/video/v32.mp4",
     "featured": false,
     "original": "VID_20250203_173745_688.mp4"
+  },
+  {
+    "id": "00",
+    "cat": "east",
+    "catName": "Восток",
+    "title": "Восток: жёлтое платье",
+    "dur": 30,
+    "orient": "h",
+    "poster": "assets/video/p00.jpg",
+    "src": "assets/video/v00.mp4",
+    "featured": false,
+    "original": "638546246_456239284.mp4"
+  },
+  {
+    "id": "01",
+    "cat": "east",
+    "catName": "Восток",
+    "title": "Восток: светящиеся крылья",
+    "dur": 21,
+    "orient": "h",
+    "poster": "assets/video/p01.jpg",
+    "src": "assets/video/v01.mp4",
+    "featured": false,
+    "original": "638546246_456239288.mp4"
+  },
+  {
+    "id": "02",
+    "cat": "east",
+    "catName": "Восток",
+    "title": "Восток: солистка в жёлтом",
+    "dur": 18,
+    "orient": "v",
+    "poster": "assets/video/p02.jpg",
+    "src": "assets/video/v02.mp4",
+    "featured": false,
+    "original": "638546246_456239289.mp4"
+  },
+  {
+    "id": "34",
+    "cat": "east",
+    "catName": "Восток",
+    "title": "Восток: синие крылья",
+    "dur": 28,
+    "orient": "v",
+    "poster": "assets/video/p34.jpg",
+    "src": "assets/video/v34.mp4",
+    "featured": false,
+    "original": "VID_20260418_140944_275.mp4"
   },
   {
     "id": "22",
@@ -230,9 +278,9 @@ window.MONETOILE_VIDEOS = [
   },
   {
     "id": "37",
-    "cat": "cancan",
-    "catName": "Кан-кан",
-    "title": "Кан-кан на банкете",
+    "cat": "latin",
+    "catName": "Латина",
+    "title": "Латина на банкете",
     "dur": 94,
     "orient": "h",
     "poster": "assets/video/p37.jpg",
@@ -265,18 +313,6 @@ window.MONETOILE_VIDEOS = [
     "original": "VID_20240223_221135.mp4"
   },
   {
-    "id": "35",
-    "cat": "wild",
-    "catName": "Дикие танцы",
-    "title": "Дикие танцы: леопард и свет",
-    "dur": 24,
-    "orient": "h",
-    "poster": "assets/video/p35.jpg",
-    "src": "assets/video/v35.mp4",
-    "featured": false,
-    "original": "VID_20261019_232402_175.mp4.mov"
-  },
-  {
     "id": "36",
     "cat": "boogie",
     "catName": "Буги-вуги",
@@ -287,6 +323,18 @@ window.MONETOILE_VIDEOS = [
     "src": "assets/video/v36.mp4",
     "featured": false,
     "original": "VID-20210213-WA0013.mp4"
+  },
+  {
+    "id": "21",
+    "cat": "boogie",
+    "catName": "Буги-вуги",
+    "title": "Буги-вуги: Снегурочки и Дед Мороз",
+    "dur": 18,
+    "orient": "v",
+    "poster": "assets/video/p21.jpg",
+    "src": "assets/video/v21.mp4",
+    "featured": false,
+    "original": "shotcut-20221218-232445-1.mp4"
   },
   {
     "id": "05",
@@ -325,6 +373,30 @@ window.MONETOILE_VIDEOS = [
     "original": "IMG_3859.MOV"
   },
   {
+    "id": "35",
+    "cat": "gatsby",
+    "catName": "Гетсби",
+    "title": "Гетсби: леопард и свет",
+    "dur": 24,
+    "orient": "h",
+    "poster": "assets/video/p35.jpg",
+    "src": "assets/video/v35.mp4",
+    "featured": false,
+    "original": "VID_20261019_232402_175.mp4.mov"
+  },
+  {
+    "id": "09",
+    "cat": "gatsby",
+    "catName": "Гетсби",
+    "title": "Гетсби: массовый танец на банкете",
+    "dur": 53,
+    "orient": "h",
+    "poster": "assets/video/p09.jpg",
+    "src": "assets/video/v09.mp4",
+    "featured": false,
+    "original": "HnVideoEditor_2026_01_28_215124469.mp4"
+  },
+  {
     "id": "07",
     "cat": "newyear",
     "catName": "Новогодний",
@@ -337,82 +409,10 @@ window.MONETOILE_VIDEOS = [
     "original": "HnVideoEditor_2025_10_12_181937956.mp4"
   },
   {
-    "id": "21",
+    "id": "06",
     "cat": "newyear",
     "catName": "Новогодний",
-    "title": "Новогодний: Снегурочки и Дед Мороз",
-    "dur": 18,
-    "orient": "v",
-    "poster": "assets/video/p21.jpg",
-    "src": "assets/video/v21.mp4",
-    "featured": false,
-    "original": "shotcut-20221218-232445-1.mp4"
-  },
-  {
-    "id": "00",
-    "cat": "led",
-    "catName": "LED-шоу",
-    "title": "LED-шоу: жёлтое платье",
-    "dur": 30,
-    "orient": "h",
-    "poster": "assets/video/p00.jpg",
-    "src": "assets/video/v00.mp4",
-    "featured": false,
-    "original": "638546246_456239284.mp4"
-  },
-  {
-    "id": "01",
-    "cat": "led",
-    "catName": "LED-шоу",
-    "title": "LED-шоу: светящиеся крылья",
-    "dur": 21,
-    "orient": "h",
-    "poster": "assets/video/p01.jpg",
-    "src": "assets/video/v01.mp4",
-    "featured": false,
-    "original": "638546246_456239288.mp4"
-  },
-  {
-    "id": "02",
-    "cat": "led",
-    "catName": "LED-шоу",
-    "title": "LED-шоу: солистка в жёлтом",
-    "dur": 18,
-    "orient": "v",
-    "poster": "assets/video/p02.jpg",
-    "src": "assets/video/v02.mp4",
-    "featured": false,
-    "original": "638546246_456239289.mp4"
-  },
-  {
-    "id": "34",
-    "cat": "led",
-    "catName": "LED-шоу",
-    "title": "LED-шоу: синие крылья",
-    "dur": 28,
-    "orient": "v",
-    "poster": "assets/video/p34.jpg",
-    "src": "assets/video/v34.mp4",
-    "featured": false,
-    "original": "VID_20260418_140944_275.mp4"
-  },
-  {
-    "id": "09",
-    "cat": "other",
-    "catName": "Другие номера",
-    "title": "Массовый танец на банкете",
-    "dur": 53,
-    "orient": "h",
-    "poster": "assets/video/p09.jpg",
-    "src": "assets/video/v09.mp4",
-    "featured": false,
-    "original": "HnVideoEditor_2026_01_28_215124469.mp4"
-  },
-  {
-    "id": "06",
-    "cat": "snegurochki",
-    "catName": "Снегурочки",
-    "title": "Снегурочки у ёлки",
+    "title": "Новогодний: Снегурочки в красном у ёлки",
     "dur": 52,
     "orient": "v",
     "poster": "assets/video/p06.jpg",
@@ -422,15 +422,27 @@ window.MONETOILE_VIDEOS = [
   },
   {
     "id": "30",
-    "cat": "snegurochki",
-    "catName": "Снегурочки",
-    "title": "Снегурочки: новогодняя программа",
+    "cat": "newyear",
+    "catName": "Новогодний",
+    "title": "Новогодний: Снегурочки в красном",
     "dur": 164,
     "orient": "h",
     "poster": "assets/video/p30.jpg",
     "src": "assets/video/v30.mp4",
     "featured": false,
     "original": "VID_20241126_175206_185.mp4.mov"
+  },
+  {
+    "id": "08",
+    "cat": "snowbirds",
+    "catName": "Снежные птицы",
+    "title": "Снежные птицы: белые крылья и огни",
+    "dur": 46,
+    "orient": "v",
+    "poster": "assets/video/p08.jpg",
+    "src": "assets/video/v08.mp4",
+    "featured": false,
+    "original": "HnVideoEditor_2025_10_12_182126314.mp4"
   },
   {
     "id": "13",
@@ -467,17 +479,5 @@ window.MONETOILE_VIDEOS = [
     "src": "assets/video/v15.mp4",
     "featured": false,
     "original": "IMG_8464.MOV.mov"
-  },
-  {
-    "id": "08",
-    "cat": "snowbirds",
-    "catName": "Снежные птицы",
-    "title": "Снежные птицы: белые крылья и огни",
-    "dur": 46,
-    "orient": "v",
-    "poster": "assets/video/p08.jpg",
-    "src": "assets/video/v08.mp4",
-    "featured": false,
-    "original": "HnVideoEditor_2025_10_12_182126314.mp4"
   }
 ];
