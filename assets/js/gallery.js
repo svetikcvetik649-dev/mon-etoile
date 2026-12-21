@@ -20,16 +20,25 @@
   var foldersEl = qs('#gallery-folders');
   var backEl = qs('#gallery-back');
   var countEl = qs('#gallery-count');
-  var CAT_ORDER = ['carnival', 'folk', 'cabaret', 'swans', 'newyear', 'ethno', 'show', 'sinatra'];
+  var CAT_ORDER = ['antre', 'carnival', 'east', 'brazil', 'cancan', 'latin', 'wild', 'boogie', 'khokhloma', 'gypsy', 'russian', 'gatsby', 'swans', 'newyear', 'snegurochki', 'sinatra', 'led'];
   var CAT_NAMES = {
+    antre: 'Антре',
     carnival: 'Бразильский карнавал',
-    folk: 'Народные танцы',
-    cabaret: 'Кабаре и варьете',
-    swans: 'Белые лебеди',
-    newyear: 'Новый год',
-    ethno: 'Этно',
-    show: 'Шоу',
-    sinatra: '9 Мая'
+    east: 'Восток',
+    brazil: 'Бразилия',
+    cancan: 'Кан-кан',
+    latin: 'Латина',
+    wild: 'Дикие танцы',
+    boogie: 'Буги-вуги',
+    khokhloma: 'Хохлома',
+    gypsy: 'Цыганский',
+    russian: 'Русский',
+    gatsby: 'Гетсби',
+    swans: 'Лебеди',
+    newyear: 'Новогодний',
+    snegurochki: 'Снегурочки',
+    sinatra: '9 Мая',
+    led: 'LED-шоу'
   };
   var CATS = CAT_ORDER.map(function (c) {
     return { id: c, name: CAT_NAMES[c], count: PHOTOS.filter(function (p) { return p.cat === c; }).length };
