@@ -1,4 +1,4 @@
-/* Видео Mon Etoile: 43 ролика, 16 видеорядов (включая Русский и Актуальное) */
+/* Видео Mon Etoile: 44 ролика, 16 видеорядов (включая Русский и Актуальное) */
 window.MONETOILE_VIDEOS = [
   {
     "id": "39",
@@ -347,6 +347,18 @@ window.MONETOILE_VIDEOS = [
     "src": "assets/video/v21.mp4",
     "featured": false,
     "original": "shotcut-20221218-232445-1.mp4"
+  },
+  {
+    "id": "47",
+    "cat": "boogie",
+    "catName": "Буги-вуги",
+    "title": "Буги-вуги: солистки в платьях в горошек во дворе",
+    "dur": 132,
+    "orient": "h",
+    "poster": "assets/video/p47.jpg",
+    "src": "assets/video/v47.mp4",
+    "featured": true,
+    "original": "638546246_456239282.mp4"
   },
   {
     "id": "05",
