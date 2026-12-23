@@ -850,6 +850,16 @@ button { font: inherit; color: inherit; }
   color: var(--ivory-mute);
   white-space: nowrap;
 }
+.modal__note {
+  margin: -8px 0 0;
+  padding: 0 26px 22px;
+  font-family: var(--font-accent);
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--gold);
+  opacity: 0.9;
+}
 
 /* ---------- Появление при скролле и анимации карточек ---------- */
 
@@ -918,7 +928,8 @@ button { font: inherit; color: inherit; }
   .scroll-cue span { font-size: 10px; }
 
   .shead__title { font-size: clamp(2.1rem, 9.4vw, 3rem); }
-  .modal__bar { flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px 18px 20px; }
+  .modal__bar { flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px 18px 10px; }
+  .modal__note { margin: 0; padding: 0 18px 18px; font-size: 14.5px; }
   .modal__player video { height: min(64vh, 520px); }
   .ribbon { padding: 12px 0; }
   .ribbon__group span { font-size: 11px; letter-spacing: 0.22em; }

@@ -122,9 +122,9 @@ window.MONETOILE_VIDEOS = [
   },
   {
     "id": "16",
-    "cat": "samba",
-    "catName": "Бразильская самба",
-    "title": "Бразильская самба: интерактив с гостями",
+    "cat": "cancan",
+    "catName": "Кан-кан",
+    "title": "Кан-кан: интерактив с гостями",
     "dur": 6,
     "orient": "sq",
     "poster": "assets/video/p16.jpg",
