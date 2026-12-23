@@ -877,6 +877,7 @@
   text-decoration: none;
   transition: border-color 0.3s var(--ease), background-color 0.3s var(--ease), transform 0.3s var(--ease);
 }
+button.actual-item { width: 100%; font: inherit; text-align: left; cursor: pointer; }
 .actual-item:hover, .actual-item:focus-visible {
   border-color: rgba(231, 192, 131, 0.62);
   background: rgba(245, 238, 228, 0.055);

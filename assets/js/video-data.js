@@ -1,4 +1,4 @@
-/* Видео Mon Etoile: 43 ролика, 14 видеорядов + Актуальное */
+/* Видео Mon Etoile: 43 ролика, 16 видеорядов (включая Русский и Актуальное) */
 window.MONETOILE_VIDEOS = [
   {
     "id": "39",
@@ -253,16 +253,16 @@ window.MONETOILE_VIDEOS = [
     "original": "VID_20220904_120834.mp4"
   },
   {
-    "id": "41",
+    "id": "45",
     "cat": "khokhloma",
     "catName": "Хохлома",
-    "title": "Хохлома в Городе мастеров",
-    "dur": 60,
+    "title": "Хохлома: три солистки в жёлто-красных сарафанах",
+    "dur": 221,
     "orient": "h",
-    "poster": "assets/video/p41.jpg",
-    "src": "assets/video/v41.mp4",
-    "featured": false,
-    "original": "VID-20210301-WA0003.mp4"
+    "poster": "assets/video/p45.jpg",
+    "src": "assets/video/v45.mp4",
+    "featured": true,
+    "original": "638546246_456239281.mp4"
   },
   {
     "id": "04",
@@ -361,16 +361,16 @@ window.MONETOILE_VIDEOS = [
     "original": "цыганский.mp4"
   },
   {
-    "id": "11",
-    "cat": "gatsby",
-    "catName": "Гетсби",
-    "title": "Гетсби: золото и чёрные перья",
-    "dur": 18,
+    "id": "46",
+    "cat": "russian",
+    "catName": "Русский",
+    "title": "Русский танец: три солистки в синих костюмах",
+    "dur": 170,
     "orient": "h",
-    "poster": "assets/video/p11.jpg",
-    "src": "assets/video/v11.mp4",
-    "featured": false,
-    "original": "IMG_3858.MOV"
+    "poster": "assets/video/p46.jpg",
+    "src": "assets/video/v46.mp4",
+    "featured": true,
+    "original": "VID_20260919_164305.mp4"
   },
   {
     "id": "12",
@@ -410,12 +410,13 @@ window.MONETOILE_VIDEOS = [
   },
   {
     "id": "43",
-    "cat": "newyear",
-    "catName": "Новогодний",
-    "title": "Новогодний: Снегурочки в красном на празднике",
+    "cat": "actual",
+    "catName": "Актуальное",
+    "title": "Актуальное: Снегурочки в красном",
     "dur": 6,
     "orient": "v",
     "poster": "assets/video/p43.jpg",
+    "posterPos": "center 25%",
     "src": "assets/video/v43.mp4",
     "featured": true,
     "original": "IMG_4009.MOV"

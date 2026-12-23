@@ -129,7 +129,7 @@
   var VIDEOS = window.MONETOILE_VIDEOS || [];
   if (!VIDEOS.length) return;
 
-  var CAT_ORDER = ['antre', 'swans', 'carnival', 'samba', 'east', 'khokhloma', 'cancan', 'latin', 'wild', 'boogie', 'gypsy', 'gatsby', 'newyear', 'snowbirds'];
+  var CAT_ORDER = ['antre', 'swans', 'carnival', 'samba', 'east', 'khokhloma', 'cancan', 'latin', 'wild', 'boogie', 'gypsy', 'russian', 'gatsby', 'newyear', 'snowbirds', 'actual'];
   var byId = {};
   VIDEOS.forEach(function (v) { byId[v.id] = v; });
 
@@ -144,7 +144,7 @@
   function renderVideoCard(v, i) {
     return '<article class="vcard card-enter" style="--i:' + Math.min(i, 12) + '">' +
       '<button type="button" class="vcard__btn" data-video="' + v.id + '" aria-label="Смотреть видео: ' + esc(v.title) + '">' +
-        '<img src="' + v.poster + '" alt="" loading="lazy" decoding="async">' +
+        '<img src="' + v.poster + '" alt="" loading="lazy" decoding="async"' + (v.posterPos ? ' style="object-position:' + v.posterPos + '"' : '') + '>' +
         '<span class="vcard__dur">' + fmtDur(v.dur) + '</span>' +
         (v.orient === 'v' ? '<span class="vcard__orient">Вертикальное</span>' : '') +
         '<span class="vcard__play">' + ICON_PLAY + '</span>' +
@@ -200,7 +200,13 @@
     }).join('');
 
     var rowVideosCount = VIDEOS.filter(function (v) { return CAT_ORDER.indexOf(v.cat) !== -1; }).length;
-    if (videoCount) videoCount.textContent = rowVideosCount + ' роликов в ' + CATS.length + ' видеорядах';
+    if (videoCount) {
+      var vLast = rowVideosCount % 10, vLast2 = rowVideosCount % 100;
+      var vWord = (vLast === 1 && vLast2 !== 11) ? 'ролик' : ((vLast >= 2 && vLast <= 4 && (vLast2 < 12 || vLast2 > 14)) ? 'ролика' : 'роликов');
+      var rLast = CATS.length % 10, rLast2 = CATS.length % 100;
+      var rWord = (rLast === 1 && rLast2 !== 11) ? 'видеоряде' : ((rLast >= 2 && rLast <= 4 && (rLast2 < 12 || rLast2 > 14)) ? 'видеорядах' : 'видеорядах');
+      videoCount.textContent = rowVideosCount + ' ' + vWord + ' в ' + CATS.length + ' ' + rWord;
+    }
     if (videoJump) {
       videoJump.innerHTML = CATS.map(function (c) {
         return '<a class="chip" href="#row-' + c.id + '">' + esc(c.name) + ' <sup>' + c.count + '</sup></a>';
