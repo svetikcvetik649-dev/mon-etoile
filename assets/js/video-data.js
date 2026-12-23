@@ -354,7 +354,7 @@ window.MONETOILE_VIDEOS = [
     "catName": "Буги-вуги",
     "title": "Буги-вуги: солистки в платьях в горошек во дворе",
     "dur": 132,
-    "orient": "h",
+    "orient": "v",
     "poster": "assets/video/p47.jpg",
     "src": "assets/video/v47.mp4",
     "featured": true,
