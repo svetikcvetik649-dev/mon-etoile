@@ -378,7 +378,7 @@ window.MONETOILE_VIDEOS = [
     "catName": "Русский",
     "title": "Русский танец: три солистки в синих костюмах",
     "dur": 170,
-    "orient": "h",
+    "orient": "v",
     "poster": "assets/video/p46.jpg",
     "src": "assets/video/v46.mp4",
     "featured": true,
